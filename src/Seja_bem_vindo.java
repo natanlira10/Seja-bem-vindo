@@ -10,7 +10,7 @@ public class Seja_bem_vindo {
         String nomeCompleto = scanner.nextLine();
 
         System.out.println("Digite seu cpf");
-        String cpf = scanner.nextLine();
+        long cpf = scanner.nextLong();
 
         System.out.println("Digite sua idade");
         int idade = scanner.nextInt();
